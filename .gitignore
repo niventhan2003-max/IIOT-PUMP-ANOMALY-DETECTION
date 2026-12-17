@@ -1,0 +1,7 @@
+# downloaded dataset (get it with: python download_data.py)
+data/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

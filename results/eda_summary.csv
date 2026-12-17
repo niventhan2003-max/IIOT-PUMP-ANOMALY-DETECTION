@@ -1,0 +1,2 @@
+runs,rows,hours_of_data,faulty_share,missing_values,shortest_run_s,longest_run_s
+34,37401,10.4,0.349,0,745,1327

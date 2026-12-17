@@ -1,0 +1,2 @@
+timestamp,calibration_rows,max_false_alarm_rate,scale_sigma rule,scale_Isolation Forest,scale_PCA T²+Q,f1_Always alarm,f1_3-sigma,f1_6-sigma,f1_Isolation Forest,f1_PCA T²+Q,far_Always alarm,far_3-sigma,far_6-sigma,far_Isolation Forest,far_PCA T²+Q
+2026-12-17 14:37,400,0.2,6,0.95,3,0.707,0.782,0.646,0.754,0.656,1.0,0.443,0.174,0.319,0.197

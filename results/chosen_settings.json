@@ -1,0 +1,5 @@
+{
+  "sigma rule": 6,
+  "Isolation Forest": 0.95,
+  "PCA T²+Q": 3
+}
