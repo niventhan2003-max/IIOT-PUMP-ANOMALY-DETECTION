@@ -20,8 +20,8 @@ You need **Python 3.9–3.12** (on a Mac, `/usr/bin/python3` works) and an inter
 for the first download.
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/niventhan2003-max/IIOT-PUMP-ANOMALY-DETECTION.git
+cd IIOT-PUMP-ANOMALY-DETECTION
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
