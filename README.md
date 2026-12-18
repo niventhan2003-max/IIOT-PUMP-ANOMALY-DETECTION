@@ -7,7 +7,7 @@ an alert in real time when the pump starts behaving abnormally.
 |---|---|
 | **Author** | Niventhan Devanand (GH1045928) |
 | **Module** | M516 Business Project in Big Data & AI, Gisma University of Applied Sciences |
-| **Video demo** | *add link here* |
+| **Video demo** | |
 | **Dataset** | Skoltech Anomaly Benchmark (SKAB) v0.9, <https://github.com/waico/SKAB> (GPL-3.0) |
 
 ![Dashboard during a fault: the score crosses the threshold and an alert fires](figures/dashboard_live_alert.png)
